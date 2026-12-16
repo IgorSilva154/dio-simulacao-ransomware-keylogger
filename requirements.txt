@@ -1,0 +1,2 @@
+cryptography>=51.0.1; python_version >= "3.15"
+cryptography>=46.0; python_version < "3.15"
